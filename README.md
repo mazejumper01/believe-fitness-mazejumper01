@@ -1,4 +1,39 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/HPW7UJ0N)
+# Believe Fitness
+
+Believe Fitness er mit afsluttende eksamensprojekt fra marts 2026.
+
+Projektet er en full-stack webapplikation til administration og visning
+af fitnessrelateret indhold.
+
+## Funktioner
+
+- Brugerlogin og autorisation
+- Administration af indhold
+- Responsive brugerflader
+- Kommunikation med et separat REST API
+- Formularvalidering og fejlhåndtering
+
+## Teknologier
+
+- Next.js
+- React
+- JavaScript/TypeScript
+- REST API
+- CSS/SCSS
+
+## Lokal installation
+
+1. Installer dependencies:
+
+   npm install
+
+2. Kopiér miljøfilen:
+
+   cp .env.example .env.local
+
+3. Start projektet:
+
+   npm run dev
 
 
-Jeg har ændret på apiet [her er link til github](https://github.com/mazejumper01/svendeprove-believe-fitness-api-mazejumper01)
+   apiet [her er link til github](https://github.com/mazejumper01/svendeprove-believe-fitness-api-mazejumper01)
